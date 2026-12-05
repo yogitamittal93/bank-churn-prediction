@@ -115,7 +115,7 @@ st.title("🏦 Bank Customer Churn Prediction")
 st.markdown(
     """
     An interactive Machine Learning dashboard that predicts
-    customer churn using four classification algorithms.
+    customer churn using three classification algorithms.
     
     Enter customer details to generate predictions and compare
     model performance on an individual customer.
